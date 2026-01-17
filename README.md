@@ -22,7 +22,7 @@ To run the project locally:
 3. Install required packages (if any):  
     ```bash
     pip install -r requirements.txt
-4.Run the main algorithm file with your input image:
+4. Run the main algorithm file with your input image:
     python main.py --input_image path/to/image.png
 5. The program will generate mathematical formulas attempting to reconstruct the image and output evaluation metrics for each formula.
 
